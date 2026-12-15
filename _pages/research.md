@@ -9,6 +9,18 @@ Research
 
 # <span style="color:#52adc8"> Publications </span>
 
+## Lopez Blanco, J.D. (2026), Why They Moved, How They Fared: Selection, Migration Motivations and Labor Market Integration Among Spanish Internal and International Migrants.
+<details>
+<summary>Read more</summary>
+This study asks whether migration motivations shape labor market integration in the same way for internal and international migrants, using Spain after the Great Recession as a case study. We draw on a nationally representative survey of university graduates from the 2013/2014 cohort, followed up to 2019. We address migration endogeneity and employment selection jointly and then examine how self-reported reasons for moving relate to earnings and occupational status among migrants. Motivations matter in both types of migration, but their role differs. Among internal migrants, motivations are associated with sharp and persistent gaps in outcomes, consistent with high human capital transferability. Among international migrants, the gaps are smaller and become narrower with job tenure, a pattern consistent with imperfect transferability and with differing opportunity costs of investing in host-country human capital. These results extend the motivations literature beyond International Migration. They also suggest that the weight of motivations depends on how much of a migrant's human capital the destination lets them use.
+<br><br>
+Journal Impact Factor: 2.5
+Category: Demography (15/51, Q2 2025)
+<br>
+  - <i>Comparative Population Studies Vol.51, 311-342, https://doi.org/10.12765/CPoS-2026-135 </i>.
+</details>
+<br>
+
 ## Lopez Blanco, J.D. (2026), The Long Shadow of Migration: How Mobility Biographies Shape Mental Health Among Older Adults in Europe.
 <details>
 <summary>Read more</summary>
